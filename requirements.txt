@@ -11,7 +11,7 @@ eth-account>=0.8.0
 ethereum-input-decoder>=0.2.2
 eth-hash<0.4.0,>=0.3.1
 eth-keyfile>=0.6.0
-eth-rlp>=0.3.0,<0.4.0
+eth-rlp>=3.0.0,<3.1.0
 eth-utils>=2
 hexbytes<0.3.0
 jinja2>=2.9
