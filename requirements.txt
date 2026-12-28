@@ -25,7 +25,7 @@ py-evm==0.7.0a1
 py-solc-x<2.0.0
 py-solc
 pytest>=3.6.0
-pyparsing<3,>=2.0.2
+pyparsing>=3.3.4,<4
 pytest-cov
 pytest_mock
 requests
